@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Land Pro | لاند برو</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Noto+Kufi+Arabic:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Using the provided Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-secondary-fixed-variant": "#5e4200",
+                "secondary": "#7c5800",
+                "tertiary-container": "#a9b2ac",
+                "surface-dim": "#d8dada",
+                "inverse-on-surface": "#eff1f0",
+                "on-secondary": "#ffffff",
+                "on-primary": "#ffffff",
+                "on-tertiary-fixed-variant": "#404944",
+                "on-primary-fixed": "#002116",
+                "surface-variant": "#e1e3e2",
+                "on-secondary-fixed": "#271900",
+                "outline-variant": "#bbcac1",
+                "on-tertiary-fixed": "#151d19",
+                "on-primary-container": "#004d38",
+                "surface-container-high": "#e6e9e8",
+                "error-container": "#ffdad6",
+                "on-primary-fixed-variant": "#00513b",
+                "background": "#f8faf9",
+                "error": "#ba1a1a",
+                "surface-tint": "#006c4f",
+                "primary-container": "#00c896",
+                "surface-bright": "#f8faf9",
+                "on-error": "#ffffff",
+                "inverse-surface": "#2e3131",
+                "surface-container": "#eceeed",
+                "on-background": "#191c1c",
+                "surface-container-highest": "#e1e3e2",
+                "tertiary-fixed": "#dce5de",
+                "on-tertiary-container": "#3c4540",
+                "on-secondary-container": "#6b4b00",
+                "surface-container-lowest": "#ffffff",
+                "secondary-container": "#feb700",
+                "primary": "#006c4f",
+                "on-surface-variant": "#3c4a43",
+                "on-tertiary": "#ffffff",
+                "tertiary": "#58605b",
+                "inverse-primary": "#3adfab",
+                "primary-fixed-dim": "#3adfab",
+                "secondary-fixed": "#ffdea8",
+                "secondary-fixed-dim": "#ffba20",
+                "on-surface": "#191c1c",
+                "tertiary-fixed-dim": "#c0c9c2",
+                "on-error-container": "#93000a",
+                "outline": "#6c7a72",
+                "surface": "#f8faf9",
+                "surface-container-low": "#f2f4f3",
+                "primary-fixed": "#60fcc6"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "stack-lg": "24px",
+                "gutter": "24px",
+                "base": "8px",
+                "stack-md": "12px",
+                "margin-desktop": "48px",
+                "container-max": "1280px",
+                "margin-mobile": "16px",
+                "stack-sm": "4px"
+            },
+            "fontFamily": {
+                "display": ["Noto Kufi Arabic", "Plus Jakarta Sans"],
+                "body": ["Noto Kufi Arabic", "Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "700"}],
+                "headline-xl-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Noto Kufi Arabic', sans-serif;
+            background-color: #f8faf9;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .kinetic-bg {
+            background: linear-gradient(135deg, #006c4f 0%, #00c896 100%);
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden">
+<!-- TopNavBar (Shared Component Identity) -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center px-6 py-4">
+<span class="text-headline-md font-display font-bold text-primary">Land Pro</span>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-lg font-label-md">
+                Get Quote
+            </button>
+</div>
+</nav>
+<!-- 1. Hero Section -->
+<header class="relative min-h-[795px] flex flex-col items-center justify-center pt-24 px-6 text-center overflow-hidden">
+<div class="space-y-6 max-w-md">
+<div class="inline-flex items-center bg-primary-container/20 text-primary px-4 py-1 rounded-full border border-primary/20">
+<span class="text-label-sm">الرائد في حلول الأرضيات</span>
+</div>
+<h1 class="text-headline-xl-mobile font-display font-extrabold text-on-background leading-tight">
+                حوّل مساحتك مع <span class="text-primary">Land Pro</span>
+</h1>
+<p class="text-body-md text-on-surface-variant">
+                نقدم حلولاً مبتكرة للأرضيات العشبية، الفينيل، والمطاط بجودة عالمية وتصاميم عصرية تناسب احتياجاتكم.
+            </p>
+<div class="flex flex-col gap-4 pt-4">
+<button class="bg-primary text-on-primary py-4 rounded-xl font-headline-md shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+                    نصل اليك في اي محافظة داخل مصر 
+                </button>
+<button class="bg-secondary-container text-on-secondary-container py-4 rounded-xl font-headline-md shadow-lg shadow-secondary/10 active:scale-95 transition-transform flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">play_circle</span>
+                    المستشفيات المدارس المكاتب الشركات
+                </button>
+</div>
+</div>
+<!-- Hero Asset Image -->
+<div class="mt-12 relative w-full aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl animate-float">
+<img class="w-full h-full object-cover" data-alt="A premium close-up of high-quality artificial grass texture with morning dew droplets, set against a modern architectural background. The scene is bathed in vibrant morning light with deep teal shadows and golden highlights, reflecting a professional and energetic high-end landscaping aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRyiqVtPyntMHAb7PFaGLSUjvFUNwg94iNndsd-CYY5A5P6II8uYGAlhi8GU0gndDSfgzE2q51-lEQyB68zSYesqv-LRwYNwcyJ0MQoe-UguTttXDFa_Xb9CVo_DNPx8K9euCq2xRsaMWPHljfHP7xMTrbNbC6drOU-RPBSvDmcO9E6PwLN7K0xX6XEKf40hlZr42aTvT6yooQ4Z1jVnJiPTQGQDb5C8qla2rAHu4Lq9MkzliEwQgyEtZWMAhZwgzuUuJR-nY8aMas"/>
+</div>
+</header>
+<!-- 2. Services Section -->
+<section class="py-20 px-6 space-y-12 bg-surface-container-low">
+<div class="text-center space-y-2">
+<h2 class="text-headline-lg font-display text-on-background">خدماتنا المتميزة</h2>
+<p class="text-body-md text-on-surface-variant max-w-xs mx-auto">تشكيلة واسعة من الحلول المتكاملة لكل أنواع المساحات</p>
+</div>
+<div class="flex flex-col gap-6">
+<!-- Vinyl -->
+<div class="glass-card p-6 rounded-2xl flex flex-col gap-4 border-r-4 border-primary">
+<div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">grid_view</span>
+</div>
+<h3 class="text-headline-md text-on-surface">أرضيات الفينيل (Vinyl)</h3>
+<p class="text-body-md text-on-surface-variant">متانة عالية وتصاميم تحاكي الطبيعة، سهلة التنظيف ومقاومة للماء.</p>
+</div>
+<!-- Artificial Grass -->
+<div class="glass-card p-6 rounded-2xl flex flex-col gap-4 border-r-4 border-secondary-container">
+<div class="bg-secondary-container/10 w-12 h-12 rounded-lg flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl">grass</span>
+</div>
+<h3 class="text-headline-md text-on-surface">العشب الصناعي</h3>
+<p class="text-body-md text-on-surface-variant">جمال دائم طوال العام بملمس طبيعي وكثافة عالية للملاعب والحدائق.</p>
+</div>
+<!-- Carpet -->
+<div class="glass-card p-6 rounded-2xl flex flex-col gap-4 border-r-4 border-primary">
+<div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">texture</span>
+</div>
+<h3 class="text-headline-md text-on-surface">السجاد الفاخر (Carpet)</h3>
+<p class="text-body-md text-on-surface-variant">رقي وفخامة تناسب المكاتب والمنازل مع عزل صوتي وحراري ممتاز.</p>
+</div>
+<!-- Rubber -->
+<div class="glass-card p-6 rounded-2xl flex flex-col gap-4 border-r-4 border-secondary-container">
+<div class="bg-secondary-container/10 w-12 h-12 rounded-lg flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl">fitness_center</span>
+</div>
+<h3 class="text-headline-md text-on-surface">الأرضيات المطاطية</h3>
+<p class="text-body-md text-on-surface-variant">أمان وحماية قصوى لمناطق الألعاب والنوادي الرياضية بامتصاص عالي للصدمات.</p>
+</div>
+<!-- Protection Systems -->
+<div class="glass-card p-6 rounded-2xl flex flex-col gap-4 border-r-4 border-primary">
+<div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">security</span>
+</div>
+<h3 class="text-headline-md text-on-surface">أنظمة الحماية</h3>
+<p class="text-body-md text-on-surface-variant">حلول متكاملة لحماية الحوائط والأرضيات في المستشفيات والمراكز الحيوية.</p>
+</div>
+</div>
+</section>
+<!-- 3. Portfolio Gallery -->
+<section class="py-20 bg-background overflow-hidden">
+<div class="px-6 mb-8 flex justify-between items-end">
+<div class="space-y-1">
+<h2 class="text-headline-lg font-display text-on-background">معرض أعمالنا</h2>
+<p class="text-body-md text-on-surface-variant">جولة سريعة في مشاريعنا المنفذة</p>
+</div>
+<button class="text-primary font-label-md flex items-center gap-1">
+                الكل <span class="material-symbols-outlined">arrow_back</span>
+</button>
+</div>
+<!-- Mobile Scrollable Gallery -->
+<div class="flex gap-4 overflow-x-auto px-6 pb-8 snap-x no-scrollbar">
+<div class="min-w-[280px] snap-center">
+<div class="h-64 rounded-3xl overflow-hidden mb-3 relative group">
+<img class="w-full h-full object-cover" data-alt="A professional photo of a modern corporate gym with high-performance black rubber flooring, accented with vibrant teal markings. The space features sleek fitness equipment and floor-to-ceiling windows with soft natural light, highlighting the premium texture and clean finish of Land Pro installations." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnK3ZAeeS5rRYhE8Mz7kOnrGA7zYR44S5Kv2XhN5pBtl29jk5RTHU-eWvpvCJKiD9YxTMt5lweTdrE8EK1fy3OiRHpmmblLXuXivGBPu549F1ufWDyAqXHuEskBsVvQLWyVyqCpROr-_o1nKQVD1wkFhVAK6neRCxN9GIhe_lQJMUIWRXrIsk1Hg13Y2wCPmFUFpmPOrE2xxLPlfTNdxOEbJUSGJh1G0vm9RinMnwSRW7w28FfET58rSzp5uq7pBj3pj_juPfdkBxN"/>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm text-primary">نادي رياضي</div>
+</div>
+</div>
+<div class="min-w-[280px] snap-center">
+<div class="h-64 rounded-3xl overflow-hidden mb-3 relative group">
+<img class="w-full h-full object-cover" data-alt="An elegant residential courtyard featuring lush green artificial grass integrated with white pebble borders and minimalist wooden decking. The lighting is golden hour, casting long soft shadows and emphasizing the vibrant, energetic green of the synthetic turf against clean architectural lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_yvohIN4zY79FCWkw0iHZIiEqzxehDMeegZ4HlKXIFAeCMq5Vz2whe3dnBNy1UFkQxMAM5_YOYCaRJZ3pOYZ3X9QpvgONA4wJdQBkT2AzA-PSJKH6M0Ia6odCWnrSUK_DPX2RdIfxFYuGYOyV8Ioy3B2yStn4T65wuNTpl3CME--luZybA_Y7d9L9TFOVP44qf04rj7M6CRsSgFFzgFeu4I436rxJDJrPX-iik8tw6Ov1h2r14XDbsgPD-f4___LHxGTh2qSEan2b"/>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm text-primary">حديقة منزلية</div>
+</div>
+</div>
+<div class="min-w-[280px] snap-center">
+<div class="h-64 rounded-3xl overflow-hidden mb-3 relative group">
+<img class="w-full h-full object-cover" data-alt="A high-end modern hospital corridor showcasing seamless healthcare-grade vinyl flooring with protective wall systems. The design uses a calming palette of soft teals and greys, with bright, clinical lighting reflecting off the pristine, polished floor surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN8hi-jySp8PUEb05UmZ9653PhuUUeDgPgbsm0p6uN9uhgM3vbJdGekkh5rALuIISz3S9-8ggR5MmIcIKhU3kZDO2NH1p2DEHjd0HIrbYvOcamPiCNmsTyrx0GD2qvhI74YBEOgmQaKOeGjofUBTVA4ZuVnWGBAKtzq6oQ8wxv7J9JyS7o0R-mndmqzlyn08Y15WtXqJvTWEy8QJzKwjkhA98idRYBKW0A16w3cubiSRjIkJpJbKffdu7T6sn_wel4HmPK1TCm3nGq"/>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm text-primary">مركز طبي</div>
+</div>
+</div>
+<div class="min-w-[280px] snap-center"><div class="h-64 rounded-3xl overflow-hidden mb-3 relative group"><img alt="Project Image" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu4dJo_o7B6DwlRFHQld2aBH3Es-cniP6lnX0Ofy6XGVOnDBI1IRYsB035i8xRk6zbqxeg98GVgef6mcw7NLdjO3nzXQs7ko2e3sLSyFZrOwYyDERViIynoaFeVUPuBWRtu3qDkXtlikrT7fmwwyfdlP065wXhT5Q_ZG9B0bQp3IVd2khVYlY1BStVEPOCqURq-zebTrU6hQk-Qo2K56iB5ntuf1zT8T07ZCJdfUOsoFpACGa_C7wadI2glZuRb1L_HrPAKE7kOYPO"/><div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm text-primary">تجهيز نوادي رياضية</div></div></div><div class="min-w-[280px] snap-center"><div class="h-64 rounded-3xl overflow-hidden mb-3 relative group"><img alt="Project Image" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-Q-uryJluNoaTXZvM-bYcw3CG-vK9sGlfWoZL4dbaqjhMbkBKqXM_ZdWG0eI9loUn90vxbHAJth_eCPS45DS5zA8Q-EI-3Z9Pw_FQwSHuyDPS7SJQbtqqFEJEQmZbQWhzyd-Bq9Lc9xudEWmJm9Y0Ib2TakW21U805wuxgzAWoS3cuHn9_41X-s-tKFCTb-zFUcs0DszH4-50291MGqHxt8stbux2m5WU6oF09iNIIKUnI0wb1774tWRm2nIDhhjwVHRkHIDjPAL4"/><div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm text-primary">فصول تعليمية</div></div></div><div class="min-w-[280px] snap-center"><div class="h-64 rounded-3xl overflow-hidden mb-3 relative group"><img alt="Project Image" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEg8vmAUP0nTV7IicD06WixR_fKu7eOTocpow7gnrgISyWtTvwWbHFI_m5jpLVoKrnMUj5W8rTvJbaZHXKUOSLrDAvd4BGToY1h9OVYBnZd_DB30-kJiqGsPON7hr8HglMFlN1QvA-tyLOaMHlOz0Vqlus38q--AwBvpsUwPfjMsACovoTV4GV3g9v_G-zmyk4RI46laGuJja_cO7nWE8oj2T8pMF3eeAaPHJqevYwKpbez-InobP1mY1uOzZ2BoB-p7h52Uenojcr"/><div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm text-primary">ممرات طبية</div></div></div><div class="min-w-[280px] snap-center"><div class="h-64 rounded-3xl overflow-hidden mb-3 relative group"><img alt="Project Image" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-mg8I3nrxqRuJvtiraLthijaCHBLkmtmZ6CYUJF7hW5_BgF5WEczY0_O5xvkrgSezSVV3RqixXDQczpl3mxdCRSlBrME7kcErKBdwsjz1GH3jCIMX6XABMXCKITOEiJxN5Yb3uqBIzwOOMCoQSlJ4uG6v_HAY_0fLkOl2NU1QaFxNWhazJZr_YHmZ0k_lQSAJQhL-3mKHMQirkwv6tC8_S6ebjkXVBg_unaqjsIgzgOpZDfY_4Tw4Mu27aqUoCxNPa4eZJcBaelJB"/><div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm text-primary">أرضيات فينيل</div></div></div><div class="min-w-[280px] snap-center"><div class="h-64 rounded-3xl overflow-hidden mb-3 relative group"><img alt="Project Image" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbtGkE9e7QQi6VlX3SpzOZyeAmpHy8RqtZI2rmJ8vpY3YhdsmywEmZR1WKJViqil1ZFEyILwhKYO_pmcnn6NP_3Cfs08ssPH6lIJqEnBOvY3VpjAsMNWz_XrBKkg_1I98VByd7LRKtxwwGGflUshab97nbsp9NKbrJdAlJR6yC27KDLV1rDZofUjjGhG5ta5eAKY2YAxxKRUBvoVpw5pvdX3ln8M0veeINDQhWgkXeAavtgjwTXxj-uAXebzM4q8WlXIIpiHK5K4M-"/><div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm text-primary">مجالس تراثية</div></div></div></div>
+</section>
+<!-- 4. Contact Section -->
+<section class="py-20 px-6 bg-primary text-on-primary">
+<div class="text-center space-y-6">
+<h2 class="text-headline-lg font-display">تواصل معنا الآن</h2>
+<p class="text-body-md opacity-90">فريقنا جاهز للرد على استفساراتكم وتقديم الدعم الفني اللازم لمشاريعكم.</p>
+<div class="grid grid-cols-1 gap-4 pt-4">
+<!-- WhatsApp -->
+<a class="bg-secondary-container text-on-secondary-container flex items-center justify-between p-5 rounded-2xl shadow-xl hover:scale-[1.02] transition-transform" href="https://wa.me/201124230970" target="_blank">
+<div class="flex items-center gap-4">
+<div class="bg-white/20 p-3 rounded-xl">
+<span class="material-symbols-outlined text-3xl">chat</span>
+</div>
+<div class="text-right">
+<div class="text-label-sm opacity-70">راسلنا عبر</div>
+<div class="text-headline-md">واتساب</div>
+</div>
+</div>
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+<!-- Facebook -->
+<a class="bg-white/10 border border-white/20 text-on-primary flex items-center justify-between p-5 rounded-2xl backdrop-blur-md hover:scale-[1.02] transition-transform" href="https://www.facebook.com/profile.php?id=100089384160073" target="_blank">
+<div class="flex items-center gap-4">
+<div class="bg-white/20 p-3 rounded-xl">
+<span class="material-symbols-outlined text-3xl">public</span>
+</div>
+<div class="text-right">
+<div class="text-label-sm opacity-70">تابعنا على</div>
+<div class="text-headline-md">فيسبوك</div>
+</div>
+</div>
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 5. Footer (Shared Component) -->
+<footer class="bg-tertiary text-on-tertiary py-12 px-6">
+<div class="flex flex-col items-center gap-8 max-w-container-max mx-auto">
+<span class="text-headline-md font-display font-bold">Land Pro</span>
+<div class="flex flex-col items-center gap-4 text-center">
+<a class="text-on-tertiary underline font-label-md" href="https://wa.me/support">WhatsApp Support</a>
+
+
+</div>
+<div class="h-px w-full bg-on-tertiary/10"></div>
+<p class="text-label-sm opacity-60 text-center leading-relaxed">
+                © 2026. All rights reserved. Designed by IBO Vision Soft.
+            </p>
+</div>
+</footer>
+<!-- Interactive Scripts -->
+<script>
+        // Simple Intersection Observer for scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.classList.add('opacity-0', 'translate-y-8', 'transition-all', 'duration-700', 'ease-out');
+            observer.observe(card);
+        });
+
+        // Horizontal scroll utility for snapping
+        const scrollContainer = document.querySelector('.no-scrollbar');
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+
+        scrollContainer.addEventListener('mousedown', (e) => {
+            isDown = true;
+            startX = e.pageX - scrollContainer.offsetLeft;
+            scrollLeft = scrollContainer.scrollLeft;
+        });
+        scrollContainer.addEventListener('mouseleave', () => isDown = false);
+        scrollContainer.addEventListener('mouseup', () => isDown = false);
+        scrollContainer.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - scrollContainer.offsetLeft;
+            const walk = (x - startX) * 2;
+            scrollContainer.scrollLeft = scrollLeft - walk;
+        });
+    </script>
+</body></html>
